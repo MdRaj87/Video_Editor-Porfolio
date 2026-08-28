@@ -309,7 +309,50 @@
 
     }
     
+    .work1{
+      width: 100%;
 
+      h1{
+        font-weight: 500;
+        font-size: 3rem;
+        letter-spacing: -1.5px;
+      }
+
+      .card{
+        display: flex;
+        gap: 7px;
+        align-items: center;
+        text-align: center;
+        margin-bottom: 20px;
+        // margin-top: -11px;
+
+        h2{
+          font-weight: 450;
+          font-size: 1.3rem;
+        }
+        .line3{
+          height: 1px;
+          width: 40px;
+          background-color: black;
+        }
+        h3{
+          font-size: 1.3rem;
+        }
+      }
+        img{
+          width: 100%;
+          height: 350px;
+          object-fit: cover;
+          object-position:  to-upper-case($string: "50px")  ;
+        }
+    }
+
+    
+
+    .work2{
+      width: 15rem;
+      height: 10rem;
+    }
 
 
 
