@@ -1,0 +1,248 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+* html,
+* body {
+  width: 100%;
+  height: 100%;
+}
+* .main {
+  padding: 0px 60px;
+}
+* .main nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+* .main nav h1 {
+  font-weight: 600;
+}
+* .main nav .side {
+  display: flex;
+  gap: 1rem;
+}
+* .main nav .side a {
+  text-decoration: none;
+  color: white;
+  gap: 1rem;
+}
+* .main nav .side .anker {
+  opacity: 30%;
+}
+* .main nav .side .anker:hover {
+  opacity: 100%;
+  transition: ease-out;
+}
+* .main .Hero {
+  margin-top: 60px;
+}
+* .main .Hero h6 {
+  font-weight: 500;
+  font-size: 1.2rem;
+  letter-spacing: -1px;
+  margin-bottom: -30px;
+}
+* .main .left {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+* .main .left h1 {
+  font-size: 8rem;
+  letter-spacing: -3px;
+  padding: 0;
+  line-height: none;
+  margin-left: 0;
+}
+* .main .left .right {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+* .main .left .right .span1 {
+  font-weight: 500;
+  letter-spacing: -3;
+}
+* .main .left .right .line {
+  width: 75px;
+  height: 1px;
+  background-color: black;
+}
+* .main .left .right span {
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+* .main .img {
+  height: 500px;
+  width: 100%;
+}
+* .main .img img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+* .main .Page2 {
+  height: 200px;
+  padding: 2rem;
+  margin: 5rem;
+  margin-top: 9rem;
+  margin-bottom: 11rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+* .main .Page2 h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+* .main .Page2 P {
+  text-align: center;
+  width: 80%;
+}
+* .main .Page2 img {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+}
+* .main .Page2 .img1 {
+  left: 100px;
+  top: 10%;
+  transform: rotate(-25deg);
+}
+* .main .Page2 .img2 {
+  right: 140px;
+  top: 0%;
+  transform: rotate(25deg);
+}
+* .main .Page2 .img3 {
+  left: 250px;
+  bottom: -45px;
+  transform: rotate(-25deg);
+}
+* .main .Page2 .img4 {
+  right: 350px;
+  bottom: -50px;
+  transform: rotate(20deg);
+}
+* .main .Page2 .newbar {
+  background-color: white;
+  padding: 5px 10px;
+}
+* .main .Page3 {
+  width: 100%;
+  position: relative;
+}
+* .main .newbar {
+  padding: 10px 0px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  margin-top: 3rem;
+  gap: 20px;
+  position: sticky;
+  background-color: white;
+  top: 0;
+}
+* .main .newbar h1 {
+  font-weight: 600;
+  font-size: 3.5rem;
+}
+* .main .newbar .line2 {
+  height: 1px;
+  width: 100px;
+  background-color: black;
+}
+* .main .newbar h2 {
+  opacity: 40%;
+  font-weight: 400;
+  font-size: 3.5rem;
+}
+* .main .space {
+  display: flex;
+  gap: 10rem;
+  padding: 10px 8px;
+  width: 100%;
+}
+* .main .space div {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 5%;
+}
+* .main .box1 {
+  background-color: grey;
+  opacity: 10;
+  height: 19rem;
+  width: 14rem;
+}
+* .main .box2 {
+  padding-top: 2rem;
+  background-color: grey;
+  height: 15rem;
+  width: 14rem;
+}
+* .main .box3 {
+  padding-top: 15px;
+  background-color: purple;
+  height: 24rem;
+  width: 14rem;
+}
+* .main .div {
+  width: 100wv;
+  height: 17rem;
+  position: relative;
+  margin: 13rem 0rem;
+}
+* .main .div img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+* .main .div .div2 {
+  top: 20%;
+  left: 50%;
+  translate: -50%;
+  position: absolute;
+}
+* .main .div .div2 h1 {
+  text-align: center;
+  font-weight: 550;
+  font-size: 3rem;
+  letter-spacing: -2px;
+  align-items: center;
+  color: black;
+  margin-bottom: 20px;
+}
+* .main .div .div2 .images {
+  width: 70px;
+}
+* .main .h1 {
+  font-weight: 500;
+  margin-bottom: -6rem;
+}
+* .main .test {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  text-align: center;
+  align-items: center;
+}
+* .main .test h1 {
+  font-weight: 550;
+  font-size: 6rem;
+}
+* .main .test img {
+  width: 25rem;
+}/*# sourceMappingURL=style.css.map */

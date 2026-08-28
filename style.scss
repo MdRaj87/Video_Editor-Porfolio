@@ -1,0 +1,317 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+
+  html,
+  body {
+    width: 100%;
+    height: 100%;
+  }
+
+  .main {
+    padding: 0px 60px;
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 10px;
+      padding-bottom: 10px;
+
+      h1 {
+        font-weight: 600;
+      }
+
+      .side {
+        display: flex;
+        gap: 1rem;
+        a {
+          text-decoration: none;
+          color: white;
+          gap: 1rem;
+        }
+
+        .anker {
+          opacity: 30%;
+
+          &:hover {
+            opacity: 100%;
+            transition: ease-out;
+          }
+        }
+      }
+    }
+
+    .Hero {
+      margin-top: 60px;
+
+      h6 {
+        font-weight: 500;
+        font-size: 1.2rem;
+        letter-spacing: -1px;
+        margin-bottom: -30px;
+      }
+    }
+
+    .left {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+
+      h1 {
+        font-size: 8rem;
+        letter-spacing: -3px;
+        padding: 0;
+        line-height: none;
+        margin-left: 0;
+      }
+
+      .right {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+
+        .span1 {
+          font-weight: 500;
+          letter-spacing: -3;
+        }
+
+        .line {
+          width: 75px;
+          height: 1px;
+          background-color: black;
+        }
+
+        span {
+          font-weight: 500;
+          letter-spacing: -0.5px;
+        }
+      }
+    }
+
+    .img {
+      height: 500px;
+      width: 100%;
+
+      img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+    }
+
+    .Page2 {
+      // width: 100%;
+      height: 200px;
+      padding: 2rem;
+      margin: 5rem;
+
+      margin-top: 9rem;
+      margin-bottom: 11rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+
+      h1 {
+        font-size: 2.5rem;
+        font-weight: 600;
+        text-align: center;
+      }
+
+      P {
+        text-align: center;
+        width: 80%;
+      }
+      img {
+        width: 50px;
+        height: 50px;
+        position: absolute;
+      }
+      .img1 {
+        left: 100px;
+        top: 10%;
+        transform: rotate(-25deg);
+      }
+
+      .img2 {
+        right: 140px;
+        top: 0%;
+        transform: rotate(25deg);
+      }
+
+      .img3 {
+        left: 250px;
+        bottom: -45px;
+        transform: rotate(-25deg);
+      }
+      .img4 {
+        right: 350px;
+        bottom: -50px;
+        transform: rotate(20deg);
+      }
+
+      .newbar {
+        background-color: white;
+        padding: 5px 10px;
+      }
+    }
+
+    .Page3 {
+      width: 100%;
+      position: relative;
+    }
+    .newbar {
+      padding: 10px 0px;
+      display: flex;
+      text-align: center;
+      align-items: center;
+      margin-top: 3rem;
+      gap: 20px;
+      position: sticky;
+      background-color: white;
+      top: 0;
+
+      h1 {
+        font-weight: 600;
+        font-size: 3.5rem;
+      }
+
+      .line2 {
+        height: 1px;
+        width: 100px;
+        background-color: black;
+      }
+      h2 {
+        opacity: 40%;
+        font-weight: 400;
+        font-size: 3.5rem;
+      }
+    }
+
+    .space {
+      display: flex;
+      // justify-content: space-between;
+      gap: 10rem;
+      padding: 10px 8px;
+      width: 100%;
+
+      div {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 5%;
+      }
+    }
+
+    .box1 {
+      background-color: grey;
+      opacity: 10;
+      height: 19rem;
+      width: 14rem;
+    }
+    .box2 {
+      padding-top: 2rem;
+      background-color: grey;
+      height: 15rem;
+      width: 14rem;
+    }
+    .box3 {
+      padding-top: 15px;
+      background-color: purple;
+      height: 24rem;
+      width: 14rem;
+    }
+
+
+
+
+    .div {
+      width: 100wv;
+      height: 17rem;
+      position: relative;
+
+      margin: 13rem 0rem;
+
+      img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+         
+      }
+
+      .div2 {
+      
+      top: 20%;
+      left: 50%;
+      translate: -50%;
+      position: absolute;
+        
+     
+       
+
+        h1 {
+          text-align: center;
+          font-weight: 550;
+           font-size: 3rem;
+          letter-spacing: -2px;
+          align-items: center;
+          color: black;
+          margin-bottom: 20px;
+           
+        }
+
+        .images {
+          
+          width: 70px;
+           
+
+        }
+      }
+    }
+
+    .h1{
+      font-weight: 500;
+      margin-bottom: -6rem;
+    }
+
+    .test{
+      display: flex;
+      flex-direction: row;
+      gap: 0.5rem;
+      text-align: center;
+      align-items: center;
+
+
+      h1{
+        font-weight: 550;
+        font-size: 6rem;
+      }
+
+      img{
+        width: 25rem;
+      }
+
+
+    }
+    
+
+
+
+
+  }
+}
