@@ -237,9 +237,6 @@
       width: 14rem;
     }
 
-
-
-
     .div {
       width: 100wv;
       height: 17rem;
@@ -251,74 +248,62 @@
         height: 100%;
         width: 100%;
         object-fit: cover;
-         
       }
 
       .div2 {
-      
-      top: 20%;
-      left: 50%;
-      translate: -50%;
-      position: absolute;
-        
-     
-       
+        top: 20%;
+        left: 50%;
+        translate: -50%;
+        position: absolute;
 
         h1 {
           text-align: center;
           font-weight: 550;
-           font-size: 3rem;
+          font-size: 3rem;
           letter-spacing: -2px;
           align-items: center;
           color: black;
           margin-bottom: 20px;
-           
         }
 
         .images {
-          
           width: 70px;
-           
-
         }
       }
     }
 
-    .h1{
+    .h1 {
       font-weight: 500;
       margin-bottom: -6rem;
     }
 
-    .test{
+    .test {
       display: flex;
       flex-direction: row;
       gap: 0.5rem;
       text-align: center;
       align-items: center;
 
-
-      h1{
+      h1 {
         font-weight: 550;
         font-size: 6rem;
       }
 
-      img{
+      img {
         width: 25rem;
       }
-
-
     }
-    
-    .work1{
+
+    .work1 {
       width: 100%;
 
-      h1{
+      h1 {
         font-weight: 500;
         font-size: 3rem;
         letter-spacing: -1.5px;
       }
 
-      .card{
+      .card {
         display: flex;
         gap: 7px;
         align-items: center;
@@ -326,35 +311,117 @@
         margin-bottom: 20px;
         // margin-top: -11px;
 
-        h2{
+        h2 {
           font-weight: 450;
           font-size: 1.3rem;
         }
-        .line3{
+        .line3 {
           height: 1px;
           width: 40px;
           background-color: black;
         }
-        h3{
+        h3 {
           font-size: 1.3rem;
         }
       }
-        img{
-          width: 100%;
-          height: 350px;
-          object-fit: cover;
-          object-position:  to-upper-case($string: "50px")  ;
+      img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        object-position: to-upper-case($string: "50px");
+      }
+    }
+
+    .maincard {
+      display: flex;
+      gap: 7rem;
+       
+
+      .work2 {
+        height: 25rem;
+        width: 20rem;
+        position: relative;
+        margin-top: 7rem;
+        .card2 {
+          display: flex;
+          text-align: center;
+          align-items: center;
+          gap: 5px;
+
+          h2,
+          h3 {
+            font-weight: 400;
+            font-size: 1rem;
+          }
+
+          .line4 {
+            height: 1px;
+            width: 40px;
+            background-color: black;
+          }
         }
+        img {
+          object-fit: cover;
+          position: absolute;
+          width: 100%;
+          height: 80%;
+          bottom: 0;
+        }
+      }
+
+      .work3 {
+        // height: 60vh;
+        width: 60vw;
+
+        margin-top: 23%;
+        margin-bottom: 20rem;
+
+        .card3 {
+          display: flex;
+          gap: 7px;
+          align-items: center;
+          text-align: center;
+          margin-bottom: 1rem;
+
+          h2,
+          h3 {
+            font-weight: 400;
+            font-size: 1rem;
+          }
+
+          .line4 {
+            height: 1px;
+            background-color: black;
+            width: 2rem;
+          }
+        }
+      }
+
+      img {
+        width: 100%;
+        object-fit: cover;
+        height: 100%;
+      }
     }
 
-    
+    footer {
+      margin-top: -7rem;
+      display: flex;
+      justify-content: space-between;
+      padding: 1rem 0rem;
 
-    .work2{
-      width: 15rem;
-      height: 10rem;
+       h2 {
+          span {
+            font-weight: 700;
+            letter-spacing: 3px;
+          }
+        }
+
+      h5 {
+        font-weight: 500;
+
+       
+      }
     }
-
-
-
   }
 }
